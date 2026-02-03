@@ -1,0 +1,6 @@
+yt-dlp
+requests
+pyinstaller
+curl-cffi
+playwright
+openpyxl
